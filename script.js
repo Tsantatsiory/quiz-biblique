@@ -19,6 +19,7 @@ categories.forEach((category) => {
     const card = document.createElement("div");
     card.className = "card";
     card.innerHTML = `
+    <h1>📖</h1>
     <h3>✨ ${category}</h3>
     <p>Test your knowledge and improve your Bible understanding.</p>
   `;
